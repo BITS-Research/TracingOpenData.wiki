@@ -1,6 +1,8 @@
 # Goals and research questions #
 The purpose of our original study was to understand how Open Government Data (OGD) is being used in academic research and explore ways to realize the potentials of OGD in advancing data-driven academic research.  We used literature mining to achieve this. 
 
+A publication of this original study is here: https://arxiv.org/pdf/1802.03074.pdf 
+
 The goals of this project for 2020 are: 
 - Replicate the methods from 2017 to update the dataset
 - Update the original dataset to determine *how* OGD were cited, mentioned, or acknowledged in the paper
