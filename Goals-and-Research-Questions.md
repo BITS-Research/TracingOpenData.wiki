@@ -1,5 +1,26 @@
 # Goals and research questions #
-The purpose of this study is to understand how Open Government Data (OGD) is being used in academic research and explore ways to realize the potentials of OGD in advancing data-driven academic research.  We will use literature mining, online survey and semi-structured interviews. The three methods support and complement each other. 
+The purpose of our original study was to understand how Open Government Data (OGD) is being used in academic research and explore ways to realize the potentials of OGD in advancing data-driven academic research.  We used literature mining to achieve this. 
+
+The goals of this project for 2020 are: 
+- Replicate the methods from 2017 to update the dataset
+- Update the original dataset to determine *how* OGD were cited, mentioned, or acknowledged in the paper
+- Survey users of the data to better understand and support their needs
+- Publish a synthesis of the text mining and survey
+
+Target venue for publication:
+- Government Information Quarterly 
+- JASIST 
+
+To update the data: 
+- Re-execute the searches (using strings that An provides) - this should be limited to ONLY new pubs (see An's notes for when she created a cut-off date for the previous study) 
+- Categorize the new publications according to our existing typology of uses
+- Update reported descriptive statistics  
+- Revisit the original dataset and add information about *how* OGD were cited, mentioned, or acknowledged in the paper
+
+In parallel we will develop and send a survey to authors from original study and new study: 
+- Extract all contact information (email addresses) from original study 
+- Nic will develop survey on Qualtrics and we will send to the first wave of participants
+- Once the new data are collected we can send a second wave of survey invitations to new authors to participate in the survey 
 
 **Literature mining** can give us a holistic view of current landscape of OGD use in academia. Through literature mining, we aim to answer the following research questions:
 
