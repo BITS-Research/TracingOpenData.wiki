@@ -28,7 +28,7 @@ Use [python](https://github.com/BITS-Research/TracingOpenData/blob/OGD-2020/Data
 
 ### Paper Extraction
 * Get readable text
-1. Python: Depending on the layout of the PDF, if it is 
+1. Python: Depending on the layout of the PDF, if it is neat, it will be effective, but if it is stange, then it may not work very well.
 2. R: Transform PDFs with [OCR](https://cran.r-project.org/web/packages/tesseract/vignettes/intro.html) first and then [analyze](https://uvastatlab.github.io/2019/05/14/reading-pdf-files-into-r-for-text-mining/ )
 3. Adobe: Transform the PDFs first and then extract
 4. APIs: Lose some papers from Scopus, or we can find a integrated API
