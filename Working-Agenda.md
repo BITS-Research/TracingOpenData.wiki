@@ -33,6 +33,10 @@ Use [python](https://github.com/BITS-Research/TracingOpenData/blob/OGD-2020/Data
 3. Adobe: Transform the PDFs first and then extract
 4. APIs: Lose some papers from Scopus, or we can find a integrated API
 
-* Select extraction objective(such as goal, usage types, and ect.)
-* Determine extraction rules
-### Data Analysis
+* Extract Objectives
+Use [python](https://github.com/BITS-Research/TracingOpenData/blob/OGD-2020/OGD2020/Data%20anaylsis/PDF_Extraction.py) to extract emails and portals appear in pdfs.
+1. [Email-list](https://github.com/BITS-Research/TracingOpenData/blob/OGD-2020/OGD2020/Data%20anaylsis/cleaned_email.txt)
+7229 emails are extracted and there are 5907 emails left after removing deplicate items. 
+Note: Part of emails may have some redudant characters in the end, eg: xxx@edu.comNames, I have some cleaned some by rules, but these are irregular.
+2. [Portals](https://github.com/BITS-Research/TracingOpenData/blob/OGD-2020/OGD2020/Data%20anaylsis/all_files.xlsx)
+There are 3503 files after remove duplicated items among these three databases. I conclude the file names and corresponding urls retrieved from it, which we can use "Ctrl+F" to locate the urls. However, some articles do not have any matched url, since the layout of pdfs are complicated so that disorganize these urls. For these articles, we have to check manually. 
