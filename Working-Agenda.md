@@ -39,4 +39,5 @@ Use [python](https://github.com/BITS-Research/TracingOpenData/blob/OGD-2020/OGD2
 7229 emails are extracted and there are 5907 emails left after removing deplicate items. 
 Note: Part of emails may have some redudant characters in the end, eg: xxx@edu.comNames, I have cleaned some wrong emails by rules, but these are irregular.
 2. [Portals](https://github.com/BITS-Research/TracingOpenData/blob/OGD-2020/OGD2020/Data%20anaylsis/all_files.xlsx):
-There are 3503 files after remove duplicated items among these three databases. I conclude the file names and corresponding urls retrieved from it, which we can use "Ctrl+F" to locate the urls. However, some articles do not have any matched url, since the layout of pdfs are complicated so that disorganize these urls. For these articles, we have to check manually. 
+There are 3503 files after remove duplicated items among these three databases. I conclude the file names and corresponding urls retrieved from it, which we can use "Ctrl+F" to locate the urls. However, some articles do not have any matched url, since the layout of pdfs are complicated so that disorganize these urls. For these articles, we have to check manually.</br>
+After removing those items with zero url, 3112 articles are left.
