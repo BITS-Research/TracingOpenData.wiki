@@ -26,9 +26,9 @@ In parallel we will develop and send a survey to authors from original study and
 
 **Literature mining** can give us a holistic view of current landscape of OGD use in academia. Through literature mining, we aim to answer the following research questions:
 
--	What fields of academic research are using OGD?
+-	What fields of academic research are using OGD? (this is determined by the journal's discipline / topic area)
 -	Where are the authors who use OGD in their research?
--	What types (themes/ sources) of OGD are used in which types of academic fields?
+-	What sources of OGD are used in which types of academic fields? (source is determined by OGD portal) 
 -	What purposes do OGD serve in academic research?
 -	How much impact has OGD made through advancing academic research?
 -  How do researchers cite, mention, or refer to OGD in a scientific publication 
